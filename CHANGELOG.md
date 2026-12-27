@@ -1,5 +1,9 @@
 # @martlet/react changelog
 
+## 1.0.2
+
+- Consume published Core 3.0.2, which retains MIT attribution and distribution provenance. The React API and visual rules are unchanged.
+
 ## 1.0.1
 
 - Consume Core 3.0.1 to restore narrow and enlarged-text control wrapping.
