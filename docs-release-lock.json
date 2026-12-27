@@ -2,8 +2,8 @@
   "family": "martlet",
   "core": {
     "name": "@martlet/core",
-    "version": "3.0.1",
-    "integrity": "sha512-wcf4KAyf1VXRUuB1+IhllZgKtlilekVBYmGf+HE5eGRTt8dIp6cr+7oBKbTnUGPlOQRBAfzhRI5JqOhwgv3K5w=="
+    "version": "3.0.2",
+    "integrity": "sha512-zTX4umKRKPnhi5c11bw15wPlDos+jV87suwS7QLRqqugS3gXZaICQ/yBD8Zi8h9vGB0r3oRuNE1Q+uCuLlvgrA=="
   },
   "vite": "8.3.5"
 }

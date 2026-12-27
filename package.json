@@ -1,6 +1,6 @@
 {
   "name": "@martlet/react",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Martlet React components",
   "type": "module",
   "license": "MIT",
@@ -28,7 +28,7 @@
     "react": "^19.0.0"
   },
   "dependencies": {
-    "@martlet/core": "3.0.1"
+    "@martlet/core": "3.0.2"
   },
   "scripts": {
     "build": "npm run build:package && npm run build:gallery",
